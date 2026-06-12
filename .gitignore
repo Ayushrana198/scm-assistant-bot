@@ -1,0 +1,82 @@
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# API Keys / Secrets
+# =========================
+secrets.json
+credentials.json
+apikeys.json
+config/secrets.*
+config/credentials.*
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# IDE Files
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Build / Cache
+# =========================
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# =========================
+# Local Databases
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Node (if applicable)
+# =========================
+node_modules/
+
+# =========================
+# ngrok / Local Tunnel Config
+# =========================
+.ngrok2/
+
+# =========================
+# Qdrant Local Storage (if used)
+# =========================
+qdrant_storage/
