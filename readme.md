@@ -9,6 +9,9 @@ An AI-powered Retrieval-Augmented Generation (RAG) chatbot built using **Flowise
 **Flowise Chatbot:**  
 https://cloud.flowiseai.com/chatbot/fd125388-434e-413b-9270-3c4bfc26fde1
 
+**Github url:**
+https://github.com/Ayushrana198/scm-assistant-bot
+
 ---
 
 # 🧠 LLM and Embeddings Used
